@@ -3,39 +3,70 @@
 ![Project Banner](vrpr.png)
 
 
-## Introduction
-VRPR is a Computer Vison Based Vehicle Registration Plate Recognition using YOLO v8 and Easy OCR. This project was developed as part of the Python Programming course at GD Goenka University. The main objective of this project is to find and extract registration numbers from vehicles.
+📘 Introduction
+
+Vehicle Number Plate Detection is a Computer Vision-based system that detects and recognizes vehicle registration numbers using YOLOv8 and EasyOCR.
+It also integrates the RTO API to automatically fetch the vehicle owner's details based on the recognized number plate.
+
+This project was developed by Ram Prakash Sharma
+ as part of an advanced Machine Learning and AI implementation using Python.
+
+🧠 Features
+
+Real-time vehicle detection using YOLOv8
+
+Text extraction from number plates using EasyOCR
+
+Automatic vehicle owner detail retrieval via RTO API
+
+Works with both images and live video streams
+
+Modular and easy-to-extend architecture
+
+⚙️ Installation
+
+Follow these steps to set up and run the project locally:
+
+Clone the repository:
+
+git clone https://github.com/Rpram980/Vehicle-Number-Plate-Detection.git
 
 
-## Installation
-To install and run this project locally, follow these steps:
+Navigate to the project directory:
 
-1. Clone the repository:
-    ```sh
-    git clone https://github.com/arbiter-gh/vrpr.git
-    ```
-2. Navigate to the project directory:
-    ```sh
-    cd vrpr
-    ```
-3. Install dependencies:
-   ```sh
-    pip install -r requirements.txt
-    ```
+cd Vehicle-Number-Plate-Detection
 
-## Usage
-1. Importing dataset:
-   ```sh
-    py DataSet/importDataSet.py
+
+Install dependencies:
+
+pip install -r requirements.txt
+
+🚀 Usage
+
+Import dataset:
+
+py DataSet/importDataSet.py
+
+
+Train the YOLOv8 model:
+
+py Train/train.py
+
+
+Run real-time detection:
+
+py Src/main.py
+
+🧰 Tools & Technologies
+
+Python
+
+OpenCV
+
+YOLOv8
+
+EasyOCR
+
    ```
 
-2. Training the model:
-   ```sh
-    py Train/train.py
-   ```
-   
-3. Detecting Registration Plate
-   ```sh
-   py Src/main.py
-   ```
 
